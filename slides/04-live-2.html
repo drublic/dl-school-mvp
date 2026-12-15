@@ -17,17 +17,117 @@
             </div>
             <p class="section-break-kicker">
               <span class="text-marker"
-                >Two Linear issues. Two Cursor agents. PRs in the cloud</span
+                >Two Linear issues, two Cursor agents, PRs in the cloud</span
               >
             </p>
             <h1 class="section-break-title">
+              <span class="text-marker">Linear, agents,</span>
               <span class="text-marker"
-                >Live 2 · Linear &amp; Agents &amp;</span
-              >
-              <span class="text-marker"
-                ><span class="u">Multitasking</span></span
+                ><span class="u">multitasking</span></span
               >
             </h1>
+            <p class="section-break-sub">
+              <span class="text-marker">Live 2</span>
+            </p>
+          </div>
+        </section>
+        <!-- ══════════════════════════════════════════════════════
+         SLIDE — Agent-ready ticket
+    ══════════════════════════════════════════════════════ -->
+        <section data-background-color="#ffffff">
+          <div class="slide-inner top">
+            <div class="dl-header">
+              <img alt="DL" src="images/dl-school-logo-icon.svg" />
+              <div class="dl-header-text">
+                <span class="dl-top">DIGITALE LEUTE</span>
+                <span class="dl-bottom">SCHOOL</span>
+              </div>
+            </div>
+
+            <span class="eyebrow">Live 2 · Ticket</span>
+            <h2>An agent-ready ticket.</h2>
+            <p
+              class="speaker-lead"
+              style="font-size: 16px; max-width: 820px; margin: 0 0 16px"
+            >
+              Acceptance is the field that matters. Write it so an agent could
+              start without you watching.
+            </p>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                gap: 12px;
+              "
+            >
+              <div
+                style="
+                  background: rgba(94, 149, 255, 0.08);
+                  border: 1px solid rgba(94, 149, 255, 0.35);
+                  border-radius: var(--radius-md);
+                  padding: 16px 14px;
+                "
+              >
+                <div class="principle-title" style="margin-bottom: 6px">
+                  Problem
+                </div>
+                <div class="principle-desc">What is broken or missing</div>
+              </div>
+              <div
+                style="
+                  background: rgba(94, 149, 255, 0.08);
+                  border: 1px solid rgba(94, 149, 255, 0.4);
+                  border-radius: var(--radius-md);
+                  padding: 16px 14px;
+                "
+              >
+                <div class="principle-title" style="margin-bottom: 6px">
+                  Acceptance
+                </div>
+                <div class="principle-desc">
+                  How we know it worked: the line you check
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--color-gray-light);
+                  border: 1px solid var(--color-border);
+                  border-radius: var(--radius-md);
+                  padding: 16px 14px;
+                "
+              >
+                <div class="principle-title" style="margin-bottom: 6px">
+                  Out of scope
+                </div>
+                <div class="principle-desc">What not to build tonight</div>
+              </div>
+              <div
+                style="
+                  background: var(--color-gray-light);
+                  border: 1px solid var(--color-border);
+                  border-radius: var(--radius-md);
+                  padding: 16px 14px;
+                "
+              >
+                <div class="principle-title" style="margin-bottom: 6px">
+                  Links
+                </div>
+                <div class="principle-desc">
+                  <code>AGENTS.md</code> · change folder · example
+                </div>
+              </div>
+            </div>
+            <div
+              class="rule-callout"
+              style="margin-top: 16px; max-width: 900px"
+            >
+              <strong>Reject plans, not diffs.</strong> Fix the ticket before
+              you assign Cursor, not after a wall of PR.
+            </div>
+            <aside class="notes">
+              Four fields only. Point at acceptance as the shared check for
+              agent, AI review, and you. Then the handoff slide.
+            </aside>
           </div>
         </section>
         <!-- ══════════════════════════════════════════════════════
@@ -44,19 +144,18 @@
             </div>
 
             <span class="eyebrow">Live 2 · Handoff</span>
-            <h2>Start in Linear. Let Cursor Run.</h2>
+            <h2>Start in Linear. Let Cursor run.</h2>
             <p
               class="speaker-lead"
               style="font-size: 16px; max-width: 820px; margin: 0 0 18px"
             >
-              Assign the issue to <strong>Cursor</strong> — or mention
-              <code>@Cursor</code> in a comment. A cloud agent picks up the
-              issue and works. You do not babysit the first one before you start
-              the second.
+              Tonight the Linear issue <strong>is the plan</strong>. Read
+              acceptance, then assign. A Cloud Agent picks it up. You do not
+              babysit the first one before you start the second.
             </p>
-            <div class="step-list" style="max-width: 900px; margin-top: 4px">
+            <div class="step-list step-list-cards" style="margin-top: 4px">
               <div class="step-item">
-                <span class="step-num">1</span>
+                <span class="step-num">01</span>
                 <div>
                   <div class="step-text">Open the Linear issue</div>
                   <div class="step-sub">
@@ -65,7 +164,19 @@
                 </div>
               </div>
               <div class="step-item">
-                <span class="step-num">2</span>
+                <span class="step-num">02</span>
+                <div>
+                  <div class="step-text">
+                    Read acceptance. Approve the plan.
+                  </div>
+                  <div class="step-sub">
+                    Same beat as Live 1 review. Wrong plan → wrong PR. Fix the
+                    issue text before you assign.
+                  </div>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">03</span>
                 <div>
                   <div class="step-text">Assignee → Cursor</div>
                   <div class="step-sub">
@@ -74,21 +185,30 @@
                 </div>
               </div>
               <div class="step-item">
-                <span class="step-num">3</span>
+                <span class="step-num">04</span>
                 <div>
                   <div class="step-text">It pushes a branch and a PR</div>
                   <div class="step-sub">
                     Track in Linear and on
-                    <code>github.com/drublic/dl-mvp-raceplanner</code>
+                    <code>github.com/drublic/dl-mvp-startlist</code>
                   </div>
                 </div>
               </div>
             </div>
+            <div
+              class="rule-callout"
+              style="margin-top: 16px; max-width: 900px"
+            >
+              <strong>Fallback:</strong> if Assign → Cursor is missing, comment
+              <code>@Cursor</code>. Still stuck: open Cloud Agents in the
+              Cursor dashboard and paste the issue body. Do not debug OAuth on
+              stage.
+            </div>
             <aside class="notes">
-              Integration must be live before Thursday: Cursor dashboard →
-              Linear connected, GitHub connected, default repo
-              drublic/dl-mvp-raceplanner. Do not debug OAuth on stage. If assign
-              Cursor is missing, @Cursor in a comment.
+              Integration must be live before Tuesday: Cursor dashboard → Linear
+              connected, GitHub connected, default repo
+              drublic/dl-mvp-startlist. Narrate step 2 out loud. Say the yellow
+              fallback once. Do not debug OAuth on stage.
             </aside>
             <p class="slide-source">
               <a
@@ -136,14 +256,16 @@
             </div>
 
             <span class="eyebrow">Live 2 · Issues</span>
-            <h2>Two Issues. Two Agents.</h2>
+            <h2>Two issues. Two agents.</h2>
             <p
               class="speaker-lead"
               style="font-size: 16px; max-width: 800px; margin: 0 0 18px"
             >
-              Same spec folder. Different reviewable units. Startgeld and auth
-              were named later — that is why they are A and B, not stuffed into
-              slice 1.
+              No new OpenSpec change. Agents read
+              <code>AGENTS.md</code>, the Live 1 slice folder for product
+              context, and <code>docs/startlist-next.md</code> for what to build.
+              Startgeld and auth stay separate reviewable units — not stuffed
+              into slice 1.
             </p>
             <div
               style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"
@@ -189,14 +311,15 @@
                 max-width: 820px;
               "
             >
-              Both: <code>Follow AGENTS.md</code>,
-              <code>Follow openspec/changes/add-race-startlist/</code>
-              and <code>examples/startlist-next.md</code>. Neither: hosting, or
-              a new product.
+              Both issues: follow <code>AGENTS.md</code>, use
+              <code>openspec/changes/add-race-startlist/</code> as product
+              context (not a rebuild), and build from
+              <code>docs/startlist-next.md</code>. Neither: hosting, or a
+              new product.
             </p>
             <aside class="notes">
-              Issues are written before Thursday from
-              examples/startlist-next.md. Kick off A, then immediately B. Do
+              Issues are written before Tuesday from
+              docs/startlist-next.md. Kick off A, then immediately B. Do
               not wait for A’s PR. If Cursor invents PayPal or OAuth,
               comment: rider request plus admin overview, stub login only.
             </aside>
@@ -216,7 +339,7 @@
             </div>
 
             <span class="eyebrow">Live 2 · Prompt</span>
-            <h2>The Issue Is the Prompt That Survives.</h2>
+            <h2>The issue is the prompt that survives.</h2>
             <div
               style="
                 display: grid;
@@ -249,8 +372,9 @@
                   Linear · Issue A
                 </div>
                 <div style="color: #27c93f">
-                  Follow AGENTS.md. Follow openspec/changes/add-race-startlist/.
-                  Read examples/startlist-next.md.
+                  Follow AGENTS.md. Use
+                  openspec/changes/add-race-startlist/ as product context.
+                  Build from docs/startlist-next.md.
                 </div>
                 <div style="margin-top: 8px">
                   Startgeld: every rider can ask for the entry fee back. An
@@ -286,8 +410,9 @@
                   Linear · Issue B
                 </div>
                 <div style="color: #27c93f">
-                  Follow AGENTS.md. Follow openspec/changes/add-race-startlist/.
-                  Read examples/startlist-next.md.
+                  Follow AGENTS.md. Use
+                  openspec/changes/add-race-startlist/ as product context.
+                  Build from docs/startlist-next.md.
                 </div>
                 <div style="margin-top: 8px">
                   Club login: one hardcoded rider plus one hardcoded admin.
@@ -300,13 +425,13 @@
               </div>
             </div>
             <aside class="notes">
-              Point at examples/startlist-next.md, then assign Cursor on A,
-              then B. Optional in each issue: [repo=drublic/dl-mvp-raceplanner]
+              Point at docs/startlist-next.md, then assign Cursor on A,
+              then B. Optional in each issue: [repo=drublic/dl-mvp-startlist]
               if the dashboard default is wrong.
             </aside>
             <p class="slide-source">
               <a
-                href="examples/startlist-next.md"
+                href="examples/docs/startlist-next.md"
                 rel="noopener"
                 target="_blank"
               >
@@ -331,7 +456,7 @@
                   />
                 </svg>
                 <span class="slide-source-label">Brief</span>
-                examples/startlist-next.md
+                examples/docs/startlist-next.md
               </a>
             </p>
           </div>
@@ -350,7 +475,7 @@
             </div>
 
             <span class="eyebrow">Live 2 · Cloud</span>
-            <h2>Both Push. You Still Review.</h2>
+            <h2>Both push. You still review.</h2>
             <div class="sdlc-rail" aria-label="SDLC progress">
               <span class="sdlc-step is-done">1 Discover</span>
               <span class="sdlc-step is-done">2 Design</span>
@@ -360,12 +485,19 @@
             </div>
             <p
               class="speaker-lead"
-              style="font-size: 16px; max-width: 820px; margin: 0 0 16px"
+              style="font-size: 16px; max-width: 820px; margin: 0 0 12px"
             >
-              Two branches. Two PRs on
-              <code>drublic/dl-mvp-raceplanner</code>. Never
+              Two branches, two PRs on
+              <code>drublic/dl-mvp-startlist</code>. Never
               <code>main</code>. You merge. They don’t.
             </p>
+            <div
+              class="rule-callout"
+              style="margin: 0 0 16px; padding: 12px 14px; font-size: 14px"
+            >
+              <strong>Never merge a PR you haven’t read yourself.</strong> AI
+              review first, then you against acceptance.
+            </div>
             <div
               style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"
             >
@@ -411,7 +543,7 @@
             </aside>
             <p class="slide-source">
               <a
-                href="https://github.com/drublic/dl-mvp-raceplanner"
+                href="https://github.com/drublic/dl-mvp-startlist"
                 rel="noopener"
                 target="_blank"
               >
@@ -436,7 +568,7 @@
                   />
                 </svg>
                 <span class="slide-source-label">Repo</span>
-                github.com/drublic/dl-mvp-raceplanner
+                github.com/drublic/dl-mvp-startlist
               </a>
             </p>
           </div>
@@ -455,21 +587,21 @@
             </div>
 
             <span class="eyebrow">Live 2 · Bonus</span>
-            <h2>Code First. Spec After.</h2>
+            <h2>Code first. Spec after.</h2>
             <p
               class="speaker-lead"
               style="font-size: 15px; margin: 0 0 14px; max-width: 820px"
             >
-              The agents just shipped from Linear. No OpenSpec change. You can
-              still land the truth — write the change that should have come
+              The agents just shipped from Linear with no OpenSpec change. You
+              can still land the truth: write the change that should have come
               first.
             </p>
-            <div class="step-list" style="max-width: 900px">
+            <div class="step-list step-list-cards">
               <div class="step-item">
-                <span class="step-num">1</span>
+                <span class="step-num">01</span>
                 <div>
                   <div class="step-text">
-                    <code>/opsx-explore</code> · Read what landed
+                    <code>/openspec-explore</code> · Read what landed
                   </div>
                   <div class="step-sub">
                     Point at the PR or the files. Map behavior before you invent
@@ -478,10 +610,10 @@
                 </div>
               </div>
               <div class="step-item">
-                <span class="step-num">2</span>
+                <span class="step-num">02</span>
                 <div>
                   <div class="step-text">
-                    <code>/opsx-propose</code> · Delta = what already shipped
+                    <code>/openspec-propose</code> · Delta = what already shipped
                   </div>
                   <div class="step-sub">
                     Requirements and scenarios for the live behavior. Not a
@@ -490,12 +622,12 @@
                 </div>
               </div>
               <div class="step-item">
-                <span class="step-num">3</span>
+                <span class="step-num">03</span>
                 <div>
                   <div class="step-text">Review · then sync · archive</div>
                   <div class="step-sub">
                     Catch wrong turns in the write-up.
-                    <code>/opsx-sync</code> + <code>/opsx-archive</code> fold
+                    <code>/openspec-sync-specs</code> + <code>/openspec-archive-change</code> fold
                     into <code>openspec/specs/</code>. Skip apply if the code is
                     already there.
                   </div>
@@ -541,95 +673,11 @@
             </p>
           </div>
         </section>
-        <!-- ══════════════════════════════════════════════════════
-         SLIDE 28 — Stop
-    ══════════════════════════════════════════════════════ -->
-        <section data-background-color="#ffffff">
-          <div class="slide-inner top">
-            <div class="dl-header">
-              <img alt="DL" src="images/dl-school-logo-icon.svg" />
-              <div class="dl-header-text">
-                <span class="dl-top">DIGITALE LEUTE</span>
-                <span class="dl-bottom">SCHOOL</span>
-              </div>
-            </div>
-
-            <span class="eyebrow">Live 2 · Stop</span>
-            <h2>Not Tonight.</h2>
-            <div class="sdlc-rail" aria-label="SDLC progress">
-              <span class="sdlc-step is-done">1 Discover</span>
-              <span class="sdlc-step is-done">2 Design</span>
-              <span class="sdlc-step is-done">3 Build</span>
-              <span class="sdlc-step is-done">4 Verify</span>
-              <span class="sdlc-step is-later">5 Release</span>
-            </div>
-            <div
-              style="
-                display: grid;
-                grid-template-columns: repeat(3, 1fr);
-                gap: 14px;
-                margin-top: 8px;
-              "
-            >
-              <div
-                style="
-                  background: rgba(245, 40, 73, 0.06);
-                  border: 1px solid rgba(245, 40, 73, 0.28);
-                  border-radius: var(--radius-md);
-                  padding: 20px;
-                  text-align: center;
-                "
-              >
-                <div class="principle-title">Deploy</div>
-              </div>
-              <div
-                style="
-                  background: rgba(245, 40, 73, 0.06);
-                  border: 1px solid rgba(245, 40, 73, 0.28);
-                  border-radius: var(--radius-md);
-                  padding: 20px;
-                  text-align: center;
-                "
-              >
-                <div class="principle-title">Remote CI matrix</div>
-              </div>
-              <div
-                style="
-                  background: rgba(245, 40, 73, 0.06);
-                  border: 1px solid rgba(245, 40, 73, 0.28);
-                  border-radius: var(--radius-md);
-                  padding: 20px;
-                  text-align: center;
-                "
-              >
-                <div class="principle-title">Refactor for taste</div>
-              </div>
-            </div>
-            <p
-              style="
-                margin-top: 24px;
-                font-size: 17px;
-                color: var(--color-gray-text);
-                max-width: 780px;
-              "
-            >
-              PRs in GitHub are not release. Hosting stays
-              <strong style="color: var(--color-black)">later</strong>. Startgeld
-              and auth are the two Linear tasks — not a third product.
-            </p>
-            <aside class="notes">
-              Same list as kickoff. Do not start a test suite, deploy, or
-              hosting. Startgeld is rider requests plus an admin overview.
-              Optional practice is
-              not homework.
-            </aside>
-          </div>
-        </section>
-        <!-- ══════════════════════════════════════════════════════
+                <!-- ══════════════════════════════════════════════════════
          SLIDE 29 — Recap Live 2
     ══════════════════════════════════════════════════════ -->
         <section data-background-color="#ffffff" data-slide-tag="summary">
-          <div class="slide-inner top">
+          <div class="slide-inner top can-now-slide">
             <div class="dl-header">
               <img alt="DL" src="images/dl-school-logo-icon.svg" />
               <div class="dl-header-text">
@@ -639,33 +687,69 @@
             </div>
 
             <span class="eyebrow">Recap · Live 2</span>
-            <h2 style="margin-bottom: 8px">What We Learned</h2>
-            <div class="recap-layout">
-              <div class="recap-takeaways">
-                <div class="recap-takeaway">
-                  <span class="mark">→</span>
-                  <p>
-                    Start in Linear. Two issues, two Cursor agents, two PRs.
-                  </p>
+            <h2>What you can do now</h2>
+            <p class="can-now-lead">
+              Parallel agents still need owners: issues, PRs, and your review.
+            </p>
+            <div class="can-now-body">
+              <div class="can-now-grid">
+                <div class="can-now-card">
+                  <span class="can-now-mark" aria-hidden="true"></span>
+                  <div class="can-now-title">Parallel needs owners</div>
+                  <div class="can-now-desc">
+                    Start in Linear. <strong>Two issues</strong>, two Cursor
+                    agents, two PRs.
+                  </div>
+                  <div class="can-now-tags">
+                    <span class="can-now-tag">Linear</span>
+                    <span class="can-now-tag">agents</span>
+                    <span class="can-now-tag">PRs</span>
+                  </div>
                 </div>
-                <div class="recap-takeaway">
-                  <span class="mark">→</span>
-                  <p>
+                <div class="can-now-card">
+                  <span class="can-now-mark" aria-hidden="true"></span>
+                  <div class="can-now-title">Own issue, own PR</div>
+                  <div class="can-now-desc">
                     Startgeld: riders ask, admin overview. Login: rider plus
                     admin. <code>AGENTS.md</code> is already loaded.
-                  </p>
+                  </div>
+                  <div class="can-now-tags">
+                    <span class="can-now-tag">Startgeld</span>
+                    <span class="can-now-tag">login</span>
+                    <span class="can-now-tag">AGENTS.md</span>
+                  </div>
                 </div>
-                <div class="recap-takeaway">
-                  <span class="mark">→</span>
-                  <p>
-                    They push. You review and merge. Parallel is coordination.
-                  </p>
+                <div class="can-now-card">
+                  <span class="can-now-mark" aria-hidden="true"></span>
+                  <div class="can-now-title">You still review</div>
+                  <div class="can-now-desc">
+                    They push. You <strong>review and merge</strong>. Parallel
+                    work does not skip ownership.
+                  </div>
+                  <div class="can-now-tags">
+                    <span class="can-now-tag">review</span>
+                    <span class="can-now-tag">merge</span>
+                    <span class="can-now-tag">own the PR</span>
+                  </div>
                 </div>
               </div>
-              <div class="recap-phrases">
-                <div class="recap-phrase">Parallel is coordination.</div>
-                <div class="recap-phrase">Own issue, own PR.</div>
-                <div class="recap-phrase">You still review.</div>
+              <div class="can-now-foot">
+                <span class="chip">Checkpoint 4 of 4</span>
+                <span class="chip primary">Next: Wrap</span>
+              </div>
+            </div>
+            <div class="can-now-track" aria-label="Workshop checkpoints">
+              <div class="can-now-track-step is-done">
+                <span class="n">1</span><span class="l">OpenSpec</span>
+              </div>
+              <div class="can-now-track-step is-done">
+                <span class="n">2</span><span class="l">The Idea</span>
+              </div>
+              <div class="can-now-track-step is-done">
+                <span class="n">3</span><span class="l">Live 1</span>
+              </div>
+              <div class="can-now-track-step is-current">
+                <span class="n">4</span><span class="l">Live 2</span>
               </div>
             </div>
           </div>

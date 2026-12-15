@@ -1,8 +1,8 @@
 # Startlist — slice scenarios (host copy)
 
-Paste into the `add-race-startlist` spec if the agent doesn’t write it. Also on the Live 1 check slide. Brief: [`startlist-slice.md`](startlist-slice.md).
+Paste into the `add-race-startlist` spec if the agent omits them. Brief: [`startlist-slice.md`](startlist-slice.md).
 
-Slice 1 covers **Amateure, Elite, and Frauen** registration. Seed/demo path below is Amateur *Rund um Merken*.
+Seed path: Amateur *Rund um Merken*.
 
 ```md
 #### Scenario: Add a rider to an existing race
@@ -19,4 +19,4 @@ Then the start list does not change
 And the app shows that the race is cancelled
 ```
 
-Fail the cancelled-race scenario on purpose if the second change (the slice) leaves it open. The first change is the shell only.
+Fail the cancelled-race scenario on purpose if the slice leaves it open. The shell change has no calendars.

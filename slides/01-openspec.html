@@ -11,11 +11,12 @@
       </div>
     </div>
     <p class="section-break-kicker">
-      Agents guess. A spec holds intent. OpenSpec holds the loop.
+      Agents guess. A spec holds the intent. OpenSpec is the loop around it.
     </p>
     <h1 class="section-break-title">
-      Block 01 · Initial <span class="u">Instructions</span>
+      Initial <span class="u">instructions</span>
     </h1>
+    <p class="section-break-sub">Block 01</p>
     <img
       alt="OpenSpec"
       class="section-break-mark"
@@ -37,39 +38,42 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>Agents Make Assumptions.</h2>
-    <p
-      class="speaker-lead"
-      style="font-size: 16px; margin: 0 0 18px; max-width: 820px"
-    >
-      Each assumption is a branch. The path might not be wrong. Our mental model
-      is just different.
+    <h2>Agents make assumptions.</h2>
+    <p class="speaker-lead">
+      Each assumption is a branch. The path might not be wrong. Your mental
+      model is just different from the agent’s.
     </p>
-    <div class="step-list" style="max-width: 900px">
-      <div class="step-item">
-        <span class="step-num">1</span>
-        <div>
-          <div class="step-text">Small scope — easy to catch</div>
-          <div class="step-sub">
+    <div class="agenda-timeline">
+      <div class="agenda-act">
+        <div class="agenda-act-num">01</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">Small scope: easy to catch</div>
+          </div>
+          <div class="agenda-act-sub">
             You see the guess, you correct it. Tonight: the shell.
           </div>
         </div>
       </div>
-      <div class="step-item">
-        <span class="step-num">2</span>
-        <div>
-          <div class="step-text">Bigger work — branches compound</div>
-          <div class="step-sub">
+      <div class="agenda-act">
+        <div class="agenda-act-num">02</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">Bigger work: branches pile up</div>
+          </div>
+          <div class="agenda-act-sub">
             Not an intelligence problem. Intent was never specified.
           </div>
         </div>
       </div>
-      <div class="step-item">
-        <span class="step-num">3</span>
-        <div>
-          <div class="step-text">A spec is more than plan mode</div>
-          <div class="step-sub">
-            Persistent. Assumptions, decisions, constraints, requirements — in
+      <div class="agenda-act">
+        <div class="agenda-act-num">03</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">A spec is more than plan mode</div>
+          </div>
+          <div class="agenda-act-sub">
+            Persistent. Assumptions, decisions, constraints, requirements: in
             git, next to the code.
           </div>
         </div>
@@ -126,14 +130,14 @@
       </div>
     </div>
 
-    <span class="eyebrow">Block 01 · Initial Instructions · 0:12–0:35</span>
-    <h2>A Prompt Is Not a Spec.</h2>
+    <span class="eyebrow">Block 01 · Initial Instructions</span>
+    <h2>A prompt is not a spec.</h2>
     <p
       class="speaker-lead"
       style="font-size: 16px; margin: 0 0 14px; max-width: 820px"
     >
-      Plan mode is not enough. Intent has to live somewhere the next session can
-      read.
+      Plan mode alone isn’t enough. Intent has to live somewhere the next
+      session can read.
     </p>
     <div
       style="
@@ -166,11 +170,11 @@
         "
       >
         <div class="principle-title" style="margin-bottom: 10px">
-          The repo doesn’t
+          The repo keeps it
         </div>
         <div class="principle-desc">
-          A spec in git is truth for you, for the agent, and for the next
-          person. Reviewable. Diffable. Archivable.
+          A spec in git is shared truth: you, the agent, the next person. You
+          can review it, diff it, and archive it.
         </div>
       </div>
     </div>
@@ -182,8 +186,8 @@
         max-width: 780px;
       "
     >
-      That’s why spec-driven: write the intent down, then point the agent at it,
-      then update the spec when you learn.
+      Write the intent down. Point the agent at it. Update the spec when you
+      learn something new.
     </p>
     <aside class="notes">
       Previous slide: the agent is guessing. This slide: chat is not where
@@ -205,13 +209,13 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>Vibe Coding Feels Powerful. Agentic Engineering Ships.</h2>
+    <h2>Vibe coding feels powerful. Agentic engineering ships.</h2>
     <p
       class="speaker-lead"
       style="font-size: 15px; margin: 0 0 18px; max-width: 820px"
     >
-      From a workflow I wrote down: you stop prompting randomly. You start
-      orchestrating. The human stays the architect.
+      From a workflow I wrote down: stop prompting at random. Orchestrate. You
+      stay the architect.
     </p>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px">
       <div
@@ -248,8 +252,8 @@
       >
         <div class="principle-title" style="margin-bottom: 8px">Agentic</div>
         <div class="principle-desc">
-          Clear goals before generation. Controlled integration. Mandatory human
-          review. AI does the multi-step work. You decide.
+          Goals before generation. You review every integration. AI runs the
+          multi-step work; you decide.
         </div>
       </div>
     </div>
@@ -304,7 +308,7 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>Every Agent Reads AGENTS.md.</h2>
+    <h2>Every agent reads AGENTS.md.</h2>
     <blockquote
       class="agents-quote"
       cite="https://agents.md/"
@@ -371,10 +375,11 @@
         "
       >
         <div class="principle-title" style="margin-bottom: 8px">
-          Every session
+          Map, not manual
         </div>
         <div class="principle-desc">
-          How we work — not this week’s prompt. Standing instructions.
+          Point at specs, commands, constraints. Keep the file thin so it stays
+          true.
         </div>
       </div>
       <div
@@ -403,13 +408,14 @@
     >
       The spec is
       <strong style="color: var(--color-black)">this</strong> change.
-      <code>AGENTS.md</code> is
-      <strong style="color: var(--color-black)">every</strong> change.
+      <code>AGENTS.md</code> is the
+      <strong style="color: var(--color-black)">map</strong> for every change.
     </p>
     <aside class="notes">
       Read the quote once, then the three cards. Beat: you do not re-explain the
-      club, SQLite, or OpenSpec in every Linear issue. AGENTS.md does. Copy
-      examples/AGENTS.md to the demo repo root as AGENTS.md before Thursday.
+      club, SQLite, or OpenSpec in every Linear issue. AGENTS.md does — as a map,
+      not a pasted manual. Copy examples/AGENTS.md to the demo repo root and
+      examples/docs/ to docs/ before Tuesday.
     </aside>
     <p class="slide-source">
       <a href="https://agents.md/" rel="noopener" target="_blank">
@@ -453,7 +459,7 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>Write It Once. Point At The Rest.</h2>
+    <h2>Write it once. Point at the rest.</h2>
     <p
       class="speaker-lead"
       style="
@@ -463,8 +469,7 @@
         margin: 0 0 16px;
       "
     >
-      Standing instructions. Short. In the product repo this file sits at the
-      root — not in <code>examples/</code>.
+      Standing instructions. Short. It sits at the root of your repo.
     </p>
     <div class="brief-file">
       <div class="brief-file-bar">
@@ -485,23 +490,29 @@
           <span class="brief-hash">##</span> How we work
         </div>
         <p>
-          Tonight two changes: <code>add-startlist-shell</code> from
-          startlist-shell.md, then <code>add-race-startlist</code> from
-          startlist-slice.md. Each: propose, review, apply. Persist with SQLite.
+          Map, not manual. Always OpenSpec: propose → review → apply one slice.
         </p>
         <div class="brief-file-h brief-file-h2">
-          <span class="brief-hash">##</span> Next slices
+          <span class="brief-hash">##</span> Changes
         </div>
         <p>
-          startlist-next.md — Startgeld (riders ask, admin overview) and club
-          login (rider plus admin). Same change id.
+          <code>add-startlist-shell</code> ← <code>docs/startlist-shell.md</code
+          ><br />
+          <code>add-race-startlist</code> ← <code>docs/startlist-slice.md</code>
+        </p>
+        <div class="brief-file-h brief-file-h2">
+          <span class="brief-hash">##</span> Later
+        </div>
+        <p>
+          <code>docs/startlist-next.md</code> — Startgeld + club login. No new
+          OpenSpec change.
         </p>
       </div>
     </div>
     <aside class="notes">
       Don’t read it out. Point: this is for agents, the notes file is for the
       idea, OpenSpec is the change. Live 2 agents get this without a special
-      paste.
+      paste. Next: name the practice — spec-driven development.
     </aside>
     <p class="slide-source">
       <a href="examples/AGENTS.md" rel="noopener" target="_blank">
@@ -532,27 +543,7 @@
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
-         SLIDE — From AGENTS.md to the product
-    ══════════════════════════════════════════════════════ -->
-<section data-background-color="#ffffff">
-  <div class="slide-inner section-break">
-    <div class="dl-header">
-      <img alt="DL" src="images/dl-school-logo-icon.svg" />
-      <div class="dl-header-text">
-        <span class="dl-top">DIGITALE LEUTE</span>
-        <span class="dl-bottom">SCHOOL</span>
-      </div>
-    </div>
-    <p class="section-break-kicker">
-      AGENTS.md is every change. Now we capture this one — the product.
-    </p>
-    <h1 class="section-break-title">
-      From Standing Instructions to the <span class="u">Change</span>
-    </h1>
-  </div>
-</section>
-<!-- ══════════════════════════════════════════════════════
-         SLIDE — The ChatGPT user-story paste
+         SLIDE — Spec-driven development
     ══════════════════════════════════════════════════════ -->
 <section data-background-color="#ffffff">
   <div class="slide-inner top">
@@ -565,134 +556,65 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>The Prompt I Used To Paste.</h2>
+    <h2>Spec-driven development.</h2>
     <p
       class="speaker-lead"
-      style="font-size: 15px; margin: 0 0 14px; max-width: 860px"
+      style="font-size: 16px; margin: 0 0 18px; max-width: 860px"
     >
-      One ChatGPT template. Then I built in Cursor. That was the spec.
+      Agentic engineering needs a durable artifact. Spec first. Then generate.
+      You stay the architect.
     </p>
-    <div
-      style="
-        background: #151616;
-        border-radius: var(--radius-md);
-        padding: 18px 22px 20px;
-        font-family: &quot;JetBrains Mono&quot;, monospace;
-        color: rgba(255, 255, 255, 0.9);
-      "
-    >
-      <div
-        style="
-          font-size: 11px;
-          font-weight: 700;
-          letter-spacing: 0.1em;
-          text-transform: uppercase;
-          color: #5e95ff;
-          margin-bottom: 12px;
-        "
-      >
-        ChatGPT
-      </div>
-      <div
-        style="
-          font-size: 15px;
-          font-weight: 600;
-          line-height: 1.55;
-          color: #fff;
-        "
-      >
-        I want to define a new feature for my application.
-      </div>
-      <div
-        style="
-          margin-top: 10px;
-          font-size: 14px;
-          line-height: 1.5;
-          color: rgba(255, 255, 255, 0.72);
-        "
-      >
-        Please generate a structured user story with:
-      </div>
-      <div
-        style="
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 4px 28px;
-          margin-top: 12px;
-          font-size: 15px;
-          font-weight: 600;
-          line-height: 1.7;
-          color: rgba(255, 255, 255, 0.92);
-        "
-      >
-        <div><span style="color: #5e95ff">1.</span> Context</div>
-        <div>
-          <span style="color: #5e95ff">6.</span> Non-Functional Requirements
-        </div>
-        <div><span style="color: #5e95ff">2.</span> User Persona</div>
-        <div><span style="color: #5e95ff">7.</span> Edge Cases</div>
-        <div><span style="color: #5e95ff">3.</span> Problem Statement</div>
-        <div>
-          <span style="color: #5e95ff">8.</span> Data &amp; State Requirements
-        </div>
-        <div><span style="color: #5e95ff">4.</span> Goal / Desired Outcome</div>
-        <div><span style="color: #5e95ff">9.</span> Acceptance Criteria</div>
-        <div>
-          <span style="color: #5e95ff">5.</span> Functional Requirements
-        </div>
-        <div>
-          <span style="color: #5e95ff">10.</span> Suggested Component Structure
-          <span style="color: rgba(255, 255, 255, 0.45)"
-            >(no implementation code)</span
-          >
+    <div class="agenda-timeline">
+      <div class="agenda-act">
+        <div class="agenda-act-num">01</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">Write the intent</div>
+          </div>
+          <div class="agenda-act-sub">
+            Scope, constraints, acceptance — in the repo, not in chat.
+          </div>
         </div>
       </div>
-      <div
-        style="
-          margin-top: 14px;
-          font-size: 13px;
-          line-height: 1.55;
-          color: rgba(255, 255, 255, 0.5);
-        "
-      >
-        Format in Markdown with clear headings.<br />
-        Be specific and avoid generic phrasing.
+      <div class="agenda-act">
+        <div class="agenda-act-num">02</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">Review the artifact</div>
+          </div>
+          <div class="agenda-act-sub">
+            Fix wrong turns in the proposal. Code waits.
+          </div>
+        </div>
+      </div>
+      <div class="agenda-act">
+        <div class="agenda-act-num">03</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">Apply against it</div>
+          </div>
+          <div class="agenda-act-sub">
+            The agent builds from the change. You decide what ships.
+          </div>
+        </div>
       </div>
     </div>
-    <aside class="notes">
-      Read the opener, point at the ten headings. Do not generate a story live.
-      Next slide: this paste is now a change folder.
-    </aside>
-    <p class="slide-source">
-      <a
-        href="https://www.hansreinl.de/blog/from-vibe-coding-agentic-engineering"
-        rel="noopener"
-        target="_blank"
-      >
-        <svg
-          aria-hidden="true"
-          fill="none"
-          viewBox="0 0 16 16"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M6.5 3.5H3.5A1.5 1.5 0 0 0 2 5v7.5A1.5 1.5 0 0 0 3.5 14H11a1.5 1.5 0 0 0 1.5-1.5V9.5"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-width="1.6"
-          />
-          <path
-            d="M8.5 2.5H13.5V7.5M13.5 2.5 7 9"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.6"
-          />
-        </svg>
-        <span class="slide-source-label">Article</span>
-        From vibe coding to agentic engineering
-      </a>
+    <p
+      style="
+        margin-top: 18px;
+        font-size: 15px;
+        color: var(--color-gray-text);
+        max-width: 820px;
+      "
+    >
+      OpenSpec is how we keep that loop next to the code. Next: the old paste
+      becomes a change folder.
     </p>
+    <aside class="notes">
+      Name the practice out loud. Beat: vibe was prompt → code; SDD is
+      intent → review → apply. Don’t dig into OpenSpec folders yet — next
+      slide maps the ChatGPT template onto the change.
+    </aside>
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
@@ -709,17 +631,17 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>That Prompt Now Lives in the Repo.</h2>
+    <h2>That prompt now lives in the repo.</h2>
     <p
       class="speaker-lead"
       style="font-size: 15px; margin: 0 0 16px; max-width: 860px"
     >
-      I used to paste a 10-point user story template into ChatGPT (context,
-      persona, requirements, edge cases, acceptance). Then I built in Cursor.
+      I used to paste a 10-point user story into ChatGPT (context, persona,
+      requirements, edge cases, acceptance), then build in Cursor.
       <strong style="color: var(--color-black)"
         >OpenSpec replaced that paste.</strong
       >
-      Same architect job. Files the agent must follow.
+      Same architect job. Different place: files the agent must follow.
     </p>
     <div
       style="
@@ -782,12 +704,13 @@
         max-width: 820px;
       "
     >
-      <code>/opsx-propose</code> writes what the template used to. You still
-      review. Then <code>/opsx-apply</code>, not a new vibe.
+      <code>/openspec-propose</code> writes what the template used to. You still
+      review. Then <code>/openspec-apply-change</code>, not a new vibe.
     </p>
     <aside class="notes">
-      They just saw the paste. Point at the two columns: that template is now a
-      change folder. Tonight the demo is OpenSpec, not ChatGPT-then-Cursor.
+      After naming SDD: show the concrete move. Old ChatGPT paste → change
+      folder. Point at the two columns. Tonight is OpenSpec in the repo, not
+      ChatGPT-then-Cursor.
     </aside>
     <p class="slide-source">
       <a href="https://openspec.dev/" rel="noopener" target="_blank">
@@ -818,7 +741,126 @@
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
-         SLIDE 8 — Two halves
+         SLIDE 8 — Layout
+    ══════════════════════════════════════════════════════ -->
+<section data-background-color="#ffffff">
+  <div class="slide-inner top slide-compact">
+    <div class="dl-header">
+      <img alt="DL" src="images/dl-school-logo-icon.svg" />
+      <div class="dl-header-text">
+        <span class="dl-top">DIGITALE LEUTE</span>
+        <span class="dl-bottom">SCHOOL</span>
+      </div>
+    </div>
+
+    <span class="eyebrow">Block 01 · Initial Instructions</span>
+    <h2>Anatomy of a change.</h2>
+    <p
+      class="speaker-lead"
+      style="font-size: 16px; margin: 0 0 16px; max-width: 820px"
+    >
+      Folders first. Skill names come later in Live 1.
+    </p>
+    <div
+      style="
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 16px;
+        margin-top: 4px;
+        align-items: start;
+      "
+    >
+      <div
+        style="
+          background: #151616;
+          border-radius: var(--radius-md);
+          padding: 20px 22px;
+          font-family: &quot;JetBrains Mono&quot;, monospace;
+          font-size: 15px;
+          font-weight: 600;
+          line-height: 1.85;
+          color: rgba(255, 255, 255, 0.92);
+        "
+      >
+        <div style="color: #5e95ff; margin-bottom: 8px">
+          openspec/changes/&lt;id&gt;/
+        </div>
+        <div>
+          proposal.md
+          <span style="color: rgba(255, 255, 255, 0.45); font-weight: 500"
+            >· why, what, scope</span
+          >
+        </div>
+        <div>
+          design.md
+          <span style="color: rgba(255, 255, 255, 0.45); font-weight: 500"
+            >· the how</span
+          >
+        </div>
+        <div>
+          tasks.md
+          <span style="color: rgba(255, 255, 255, 0.45); font-weight: 500"
+            >· the plan</span
+          >
+        </div>
+        <div>
+          specs/…/spec.md
+          <span style="color: rgba(255, 255, 255, 0.45); font-weight: 500"
+            >· acceptance</span
+          >
+        </div>
+      </div>
+      <div style="display: grid; gap: 12px">
+        <div
+          style="
+            background: rgba(94, 149, 255, 0.08);
+            border: 1px solid rgba(94, 149, 255, 0.35);
+            border-radius: var(--radius-md);
+            padding: 16px 16px;
+          "
+        >
+          <div class="principle-title" style="margin-bottom: 6px">
+            <code>AGENTS.md</code>
+          </div>
+          <div class="principle-desc">
+            A map at the repo root: point at specs, commands, constraints. Not
+            the whole manual.
+          </div>
+        </div>
+        <div
+          style="
+            background: var(--color-gray-light);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 16px 16px;
+          "
+        >
+          <div class="principle-title" style="margin-bottom: 6px">
+            <code>openspec/specs/</code>
+          </div>
+          <div class="principle-desc">
+            The <strong>truth</strong> after archive. Deltas land here.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="rule-callout"
+      style="margin-top: 16px; padding: 12px 14px; font-size: 14px"
+    >
+      <strong>Review the spec before any code.</strong>
+      <code>proposal.md</code> is the shared contract. Product and eng meet
+      there.
+    </div>
+    <aside class="notes">
+      Lead with artifacts, not slash skills. Point at the tree: proposal →
+      design → tasks → acceptance. AGENTS.md is the map for every agent. Live 1
+      will name the skills that write these files.
+    </aside>
+  </div>
+</section>
+<!-- ══════════════════════════════════════════════════════
+         SLIDE 9 — Two halves
     ══════════════════════════════════════════════════════ -->
 <section data-background-color="#ffffff">
   <div class="slide-inner top">
@@ -831,12 +873,12 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>Two Halves. Keep Them Separate.</h2>
+    <h2>Two halves. Keep them separate.</h2>
     <p
       class="speaker-lead"
       style="font-size: 16px; margin: 0 0 22px; max-width: 820px"
     >
-      Terminal and Cursor chat are different surfaces. We need both.
+      Terminal and Cursor chat are different surfaces. Tonight we use both.
     </p>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px">
       <div
@@ -896,135 +938,24 @@
         <div
           style="
             font-family: &quot;JetBrains Mono&quot;, monospace;
-            font-size: 18px;
+            font-size: 16px;
             line-height: 1.8;
             font-weight: 600;
           "
         >
-          <div><code>/opsx-explore</code></div>
-          <div><code>/opsx-propose</code></div>
-          <div><code>/opsx-apply</code></div>
-          <div><code>/opsx-update</code></div>
-          <div><code>/opsx-sync</code></div>
-          <div><code>/opsx-archive</code></div>
-        </div>
-      </div>
-    </div>
-    <div
-      style="
-        margin-top: 18px;
-        padding: 14px 16px;
-        background: rgba(254, 211, 91, 0.18);
-        border-left: 3px solid var(--color-accent-yellow);
-        border-radius: 4px;
-        font-size: 14px;
-      "
-    >
-      <strong>Hyphen spelling:</strong> <code>/opsx-propose</code>, not
-      <code>/opsx:propose</code>.
-    </div>
-  </div>
-</section>
-<!-- ══════════════════════════════════════════════════════
-         SLIDE 9 — Layout
-    ══════════════════════════════════════════════════════ -->
-<section data-background-color="#ffffff">
-  <div class="slide-inner top slide-compact">
-    <div class="dl-header">
-      <img alt="DL" src="images/dl-school-logo-icon.svg" />
-      <div class="dl-header-text">
-        <span class="dl-top">DIGITALE LEUTE</span>
-        <span class="dl-bottom">SCHOOL</span>
-      </div>
-    </div>
-
-    <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>Layout in the Repo</h2>
-    <div
-      style="
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        gap: 14px;
-        margin-top: 8px;
-      "
-    >
-      <div
-        style="
-          background: rgba(94, 149, 255, 0.08);
-          border: 1px solid rgba(94, 149, 255, 0.35);
-          border-radius: var(--radius-md);
-          padding: 18px 16px;
-        "
-      >
-        <div class="principle-title" style="margin-bottom: 8px">
-          <code>AGENTS.md</code>
-        </div>
-        <div class="principle-desc">
-          Standing instructions at the repo root. Every agent, every session.
-        </div>
-      </div>
-      <div
-        style="
-          background: var(--color-gray-light);
-          border: 1px solid var(--color-border);
-          border-radius: var(--radius-md);
-          padding: 18px 16px;
-        "
-      >
-        <div class="principle-title" style="margin-bottom: 8px">
-          <code>openspec/specs/</code>
-        </div>
-        <div class="principle-desc">
-          The <strong>truth</strong>: what the system currently specifies. After
-          archive, the delta lands here.
-        </div>
-      </div>
-      <div
-        style="
-          background: var(--color-gray-light);
-          border: 1px solid var(--color-border);
-          border-radius: var(--radius-md);
-          padding: 18px 16px;
-        "
-      >
-        <div class="principle-title" style="margin-bottom: 8px">
-          <code>openspec/changes/&lt;id&gt;/</code>
-        </div>
-        <div class="principle-desc">
-          The <strong>proposal</strong>: design, tasks, spec deltas, while the
-          change is open.
-        </div>
-      </div>
-    </div>
-    <div class="step-grid" style="flex: none; margin-top: 12px">
-      <div class="step-item">
-        <span class="step-num">→</span>
-        <div>
-          <div class="step-text">
-            <code>proposal.md</code> · Why &amp; scope
+          <div><code>/openspec</code> · router</div>
+          <div style="margin-top: 8px; font-size: 14px; font-weight: 500">
+            or name a skill:
           </div>
+          <div><code>/openspec-propose</code></div>
+          <div><code>/openspec-apply-change</code></div>
+          <div><code>/openspec-archive-change</code></div>
         </div>
       </div>
-      <div class="step-item">
-        <span class="step-num">→</span>
-        <div>
-          <div class="step-text">
-            <code>design.md</code> · Technical decisions
-          </div>
-        </div>
-      </div>
-      <div class="step-item">
-        <span class="step-num">→</span>
-        <div>
-          <div class="step-text"><code>tasks.md</code> · Slices to apply</div>
-        </div>
-      </div>
-      <div class="step-item">
-        <span class="step-num">→</span>
-        <div>
-          <div class="step-text">Spec deltas · What changes in the truth</div>
-        </div>
-      </div>
+    </div>
+    <div class="rule-callout" style="margin-top: 18px; font-size: 14px">
+      Type <code>/openspec</code> and ask in plain words — or pick a skill.
+      Live 1 demos the named ones. Folders first; spellings second.
     </div>
   </div>
 </section>
@@ -1042,71 +973,66 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>The Loop</h2>
-    <div class="step-list step-list-five">
+    <h2>The loop</h2>
+    <div class="step-list step-list-cards step-list-five">
       <div class="step-item">
-        <span class="step-num">1</span>
+        <span class="step-num">01</span>
         <div>
-          <div class="step-text">
-            <code>/opsx-explore</code> · Map the problem
-          </div>
+          <div class="step-text">Explore · map the problem</div>
           <div class="step-sub">
-            Understand the codebase before you commit to a change
+            Read the codebase before you commit
+            (<code>/openspec-explore</code>).
+            <strong>Tonight: skip</strong> — empty repo, notes already written.
           </div>
         </div>
       </div>
       <div class="step-item">
-        <span class="step-num">2</span>
+        <span class="step-num">02</span>
         <div>
-          <div class="step-text">
-            <code>/opsx-propose</code> · Draft the change
-          </div>
+          <div class="step-text">Propose · draft the change</div>
           <div class="step-sub">
-            Structure your intent: assumptions, decisions, constraints
+            Write down assumptions, decisions, and constraints
+            (<code>/openspec-propose</code>)
           </div>
         </div>
       </div>
       <div class="step-item">
-        <span class="step-num">3</span>
+        <span class="step-num">03</span>
         <div>
           <div class="step-text">Review the proposal</div>
           <div class="step-sub">
             Catch wrong turns before they become wrong code. Fix with
-            <code>/opsx-update</code>
+            <code>/openspec-update-change</code>
           </div>
         </div>
       </div>
       <div class="step-item">
-        <span class="step-num">4</span>
+        <span class="step-num">04</span>
         <div>
-          <div class="step-text">
-            <code>/opsx-apply</code> · Build one slice
-          </div>
+          <div class="step-text">Apply · build one slice</div>
           <div class="step-sub">
-            Point the agent at the spec. Build to the blueprint. Tonight: shell,
-            sync, archive, then the slice.
+            Point the agent at the spec
+            (<code>/openspec-apply-change</code>). Tonight: shell, sync,
+            archive, then the slice.
           </div>
         </div>
       </div>
       <div class="step-item">
-        <span class="step-num">5</span>
+        <span class="step-num">05</span>
         <div>
-          <div class="step-text">
-            <code>/opsx-archive</code> · Land the delta
-          </div>
+          <div class="step-text">Archive · land the delta</div>
           <div class="step-sub">
-            Specs don’t disappear. They compound — a living record in
-            <code>openspec/specs/</code>
+            Specs accumulate in <code>openspec/specs/</code>
+            (<code>/openspec-archive-change</code>)
           </div>
         </div>
       </div>
     </div>
     <aside class="notes">
-      Tell the loop as a story: structure intent → catch wrong turns → build to
-      the blueprint → specs compound. Tonight we walk 2→3→4 live, twice — sync
-      then archive the shell before the second propose. Small scope first so
-      branches stay catchable. Live 2: Linear → cloud agents. No archive there —
-      no new OpenSpec change.
+      Say explore is real but we skip it tonight — greenfield + notes files.
+      Walk 2→3→4 live, twice; sync then archive the shell before the second
+      propose. Live 2: Linear issue is the plan — no new OpenSpec change.
+      Bonus later covers explore after a parallel PR.
     </aside>
   </div>
 </section>
@@ -1124,13 +1050,33 @@
     </div>
 
     <span class="eyebrow">Block 01 · Initial Instructions</span>
-    <h2>The Same Loop Across the SDLC</h2>
+    <h2>The same loop across the SDLC</h2>
     <p
       class="speaker-lead"
-      style="font-size: 16px; max-width: 860px; margin: 0 0 14px"
+      style="font-size: 16px; max-width: 860px; margin: 0 0 12px"
     >
-      OpenSpec is the mechanism. The software development lifecycle is the map.
-      Agent executes; human owns intent, constraints, and acceptance.
+      OpenSpec is the mechanism. The software development lifecycle is where it
+      sits.
+    </p>
+    <div class="account-rail" aria-label="Agent proposes. You decide.">
+      <div class="account-rail-row agent">
+        <span class="account-who">Agent</span>
+        <span class="account-band">Proposes</span>
+      </div>
+      <div class="account-rail-row human">
+        <span class="account-who">You</span>
+        <span class="account-band owns">Decide</span>
+      </div>
+    </div>
+    <p
+      style="
+        margin: 10px 0 14px;
+        font-size: 14px;
+        color: var(--color-gray-text);
+        max-width: 860px;
+      "
+    >
+      Accountability does not move. The agent drafts. You still own the call.
     </p>
     <div class="sdlc-map">
       <div class="sdlc-map-card is-tonight">
@@ -1138,7 +1084,7 @@
         <div class="sdlc-map-title">Discover</div>
         <div class="sdlc-map-tonight">
           <strong>Tonight:</strong> product idea →
-          <code>/opsx-propose</code>
+          <code>/openspec-propose</code>
         </div>
       </div>
       <div class="sdlc-map-card is-tonight">
@@ -1154,7 +1100,7 @@
         <div class="sdlc-map-title">Build</div>
         <div class="sdlc-map-tonight">
           <strong>Tonight:</strong>
-          <code>/opsx-apply</code> · one slice · branch / PR
+          <code>/openspec-apply-change</code> · one slice · branch / PR
         </div>
       </div>
       <div class="sdlc-map-card is-tonight">
@@ -1174,10 +1120,8 @@
       </div>
     </div>
     <aside class="notes">
-      Blog names: Discovery &amp; Requirements → Design &amp; Solution Shaping →
-      Implementation &amp; Integration → Verification &amp; Quality Gates →
-      Release &amp; Operations. Tonight is a thin cut through 1–4; 5 stays “Not
-      tonight”. Human owns acceptance every phase.
+      Open with the rail: agent proposes, you decide — every phase. Then the
+      five cards. Tonight is a thin cut through 1–4; 5 stays “Not tonight”.
     </aside>
     <p class="slide-source">
       <a
@@ -1215,7 +1159,7 @@
          SLIDE 12 — Recap Initial Instructions
     ══════════════════════════════════════════════════════ -->
 <section data-background-color="#ffffff" data-slide-tag="summary">
-  <div class="slide-inner top">
+  <div class="slide-inner top can-now-slide">
     <div class="dl-header">
       <img alt="DL" src="images/dl-school-logo-icon.svg" />
       <div class="dl-header-text">
@@ -1225,35 +1169,70 @@
     </div>
 
     <span class="eyebrow">Recap · Initial Instructions</span>
-    <h2 style="margin-bottom: 8px">What We Learned</h2>
-    <div class="recap-layout">
-      <div class="recap-takeaways">
-        <div class="recap-takeaway">
-          <span class="mark">→</span>
-          <p>
-            <code>AGENTS.md</code> at the repo root — Cursor chat and cloud
-            agents. Standing instructions, every session.
-          </p>
+    <h2>What you can do now</h2>
+    <p class="can-now-lead">
+      Standing instructions in the repo, intent that survives the session, and a
+      loop you can run again.
+    </p>
+    <div class="can-now-body">
+      <div class="can-now-grid">
+        <div class="can-now-card">
+          <span class="can-now-mark" aria-hidden="true"></span>
+          <div class="can-now-title">AGENTS.md</div>
+          <div class="can-now-desc">
+            Put it at the repo root — Cursor chat and cloud agents. Standing
+            instructions, every session.
+          </div>
+          <div class="can-now-tags">
+            <span class="can-now-tag">AGENTS.md</span>
+            <span class="can-now-tag">Cursor</span>
+            <span class="can-now-tag">cloud agents</span>
+          </div>
         </div>
-        <div class="recap-takeaway">
-          <span class="mark">→</span>
-          <p>
-            Agents make assumptions. Each one is a branch. A spec makes intent
-            persistent — more than plan mode.
-          </p>
+        <div class="can-now-card">
+          <span class="can-now-mark" aria-hidden="true"></span>
+          <div class="can-now-title">Assumptions are branches</div>
+          <div class="can-now-desc">
+            Agents guess. Each guess is a branch. A
+            <strong>spec</strong> makes intent persistent — more than plan mode.
+          </div>
+          <div class="can-now-tags">
+            <span class="can-now-tag">assumptions</span>
+            <span class="can-now-tag">spec</span>
+            <span class="can-now-tag">plan mode</span>
+          </div>
         </div>
-        <div class="recap-takeaway">
-          <span class="mark">→</span>
-          <p>
-            Propose → review → apply → archive. Structure intent. Catch wrong
-            turns. Build to the blueprint. Specs compound.
-          </p>
+        <div class="can-now-card">
+          <span class="can-now-mark" aria-hidden="true"></span>
+          <div class="can-now-title">Build against the spec</div>
+          <div class="can-now-desc">
+            <strong>Propose → review → apply → archive</strong>. Fix wrong turns
+            in the proposal. Specs accumulate in the repo.
+          </div>
+          <div class="can-now-tags">
+            <span class="can-now-tag">propose</span>
+            <span class="can-now-tag">apply</span>
+            <span class="can-now-tag">archive</span>
+          </div>
         </div>
       </div>
-      <div class="recap-phrases">
-        <div class="recap-phrase">Assumptions are branches.</div>
-        <div class="recap-phrase">Spec layer is the upgrade.</div>
-        <div class="recap-phrase">Build to the blueprint.</div>
+      <div class="can-now-foot">
+        <span class="chip">Checkpoint 1 of 4</span>
+        <span class="chip primary">Next: The Idea</span>
+      </div>
+    </div>
+    <div class="can-now-track" aria-label="Workshop checkpoints">
+      <div class="can-now-track-step is-current">
+        <span class="n">1</span><span class="l">OpenSpec</span>
+      </div>
+      <div class="can-now-track-step">
+        <span class="n">2</span><span class="l">The Idea</span>
+      </div>
+      <div class="can-now-track-step">
+        <span class="n">3</span><span class="l">Live 1</span>
+      </div>
+      <div class="can-now-track-step">
+        <span class="n">4</span><span class="l">Live 2</span>
       </div>
     </div>
     <aside class="notes">

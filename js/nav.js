@@ -81,11 +81,6 @@
     if (e.key === "Escape") navClose();
   });
 
-  window.navRebuild = function () {
-    buildNav();
-    markActive();
-  };
-
   function init() {
     buildNav();
     Reveal.on("slidechanged", markActive);
@@ -94,8 +89,4 @@
   if (window.Reveal) {
     Reveal.isReady() ? init() : Reveal.on("ready", init);
   }
-
-  document.addEventListener("dl-lang-change", function () {
-    if (typeof window.navRebuild === "function") window.navRebuild();
-  });
 })();

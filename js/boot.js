@@ -12,7 +12,9 @@
     "slides/05-close.html",
   ];
 
-  function injectDlHeaders() {
+  var TAG_LABELS = { repeat: "Repeat", bonus: "Bonus", summary: "Summary" };
+
+  function prepareInSlideHeaders() {
     var headerHtml =
       '<div class="dl-header">' +
       '<img src="images/dl-school-logo-icon.svg" alt="DL">' +
@@ -22,34 +24,17 @@
       "</div>" +
       "</div>";
 
-    var tagLabels = { repeat: "Repeat", bonus: "Bonus", summary: "Summary" };
-
-    function ensureSlideTag(sec, header) {
-      var tag = (sec.getAttribute("data-slide-tag") || "").toLowerCase();
-      if (!tag || !tagLabels[tag] || header.querySelector(".slide-tag")) return;
-      var el = document.createElement("span");
-      el.className = "slide-tag slide-tag-" + tag;
-      el.textContent = tagLabels[tag];
-      header.appendChild(el);
-    }
-
     document
       .querySelectorAll(".reveal .slides > section")
       .forEach(function (sec) {
         var inner = sec.querySelector(":scope > .slide-inner");
         if (!inner) return;
 
-        var header = inner.querySelector(":scope > .dl-header");
-        if (!header) {
+        // Ensure a header node exists in markup for older fragments; chrome
+        // renders the visible one, and CSS hides these in-slide copies.
+        if (!inner.querySelector(":scope > .dl-header")) {
           inner.insertAdjacentHTML("afterbegin", headerHtml);
-          header = inner.querySelector(":scope > .dl-header");
-          var bg = (sec.getAttribute("data-background-color") || "").toLowerCase();
-          if (bg === "#151616" || bg === "#000" || bg === "#000000") {
-            header.classList.add("dl-header-dark");
-          }
         }
-
-        ensureSlideTag(sec, header);
 
         var legacyLogo = inner.querySelector(
           'img[src="images/dl-school-logo.svg"]',
@@ -62,8 +47,86 @@
       });
   }
 
+  function syncDeckChromeHeaderLayout() {
+    var chrome = document.getElementById("deck-chrome-header");
+    if (!chrome || typeof Reveal === "undefined" || !Reveal.isReady()) return;
+
+    // Pin to the Reveal stage (stable across transitions) — never to a
+    // per-slide spacer, which moves off-screen while slides animate.
+    var scale = Reveal.getScale();
+    var conf = Reveal.getConfig();
+    var slideW = conf.width;
+    var slideH = conf.height;
+    var reveal = document.querySelector(".reveal");
+    if (!reveal) return;
+    var stage = reveal.getBoundingClientRect();
+    var scaledW = slideW * scale;
+    var scaledH = slideH * scale;
+    var slideLeft = stage.left + (stage.width - scaledW) / 2;
+    var slideTop = stage.top + (stage.height - scaledH) / 2;
+
+    var slide = Reveal.getCurrentSlide();
+    var inner = slide && slide.querySelector(":scope > .slide-inner");
+    var padL = 56;
+    var padR = 56;
+    // Keep header Y identical on every slide (ignore per-slide padding-top
+    // variants like .slide-compact). Matches absolute .dl-header top in CSS.
+    var padT = 36;
+    if (inner) {
+      var cs = getComputedStyle(inner);
+      padL = parseFloat(cs.paddingLeft) || padL;
+      padR = parseFloat(cs.paddingRight) || padR;
+    }
+
+    chrome.style.left = Math.round(slideLeft + padL * scale) + "px";
+    chrome.style.top = Math.round(slideTop + padT * scale) + "px";
+    chrome.style.width = Math.round(slideW - padL - padR) + "px";
+    chrome.style.transform = "scale(" + scale + ")";
+    chrome.style.transformOrigin = "top left";
+  }
+
+  function triggerLoopMark(slide) {
+    document.querySelectorAll(".loop-mark.is-marking").forEach(function (el) {
+      el.classList.remove("is-marking");
+    });
+    if (!slide || !slide.getAttribute("data-loop-start")) return;
+    var mark = slide.querySelector(".loop-mark");
+    if (!mark) return;
+    void mark.offsetWidth;
+    mark.classList.add("is-marking");
+  }
+
+  function syncDeckChrome() {
+    var slide = Reveal.getCurrentSlide();
+    var bg = (
+      (slide && slide.getAttribute("data-background-color")) ||
+      ""
+    ).toLowerCase();
+    var dark = bg === "#151616" || bg === "#000" || bg === "#000000";
+    document.documentElement.classList.toggle("deck-chrome-dark", dark);
+
+    var chrome = document.getElementById("deck-chrome-header");
+    if (!chrome) return;
+
+    var existing = chrome.querySelector(".slide-tag");
+    if (existing) existing.remove();
+
+    var tag = ((slide && slide.getAttribute("data-slide-tag")) || "").toLowerCase();
+    if (tag && TAG_LABELS[tag]) {
+      var el = document.createElement("span");
+      el.className = "slide-tag slide-tag-" + tag;
+      el.textContent = TAG_LABELS[tag];
+      chrome.appendChild(el);
+    }
+
+    // Contrast/tag only on slide change; layout stays put (footer-like).
+    // Still refresh layout in case padding class differs between slides.
+    syncDeckChromeHeaderLayout();
+    triggerLoopMark(slide);
+  }
+
   function startDeck() {
-    injectDlHeaders();
+    prepareInSlideHeaders();
 
     var kiosk = new URLSearchParams(window.location.search).has("kiosk");
 
@@ -89,22 +152,15 @@
       plugins: [RevealNotes],
     });
 
-    function syncDeckChromeContrast() {
-      var slide = Reveal.getCurrentSlide();
-      var bg = (
-        (slide && slide.getAttribute("data-background-color")) ||
-        ""
-      ).toLowerCase();
-      var dark = bg === "#151616" || bg === "#000" || bg === "#000000";
-      document.documentElement.classList.toggle("deck-chrome-dark", dark);
-    }
-    Reveal.on("ready", syncDeckChromeContrast);
-    Reveal.on("slidechanged", syncDeckChromeContrast);
+    Reveal.on("ready", syncDeckChrome);
+    Reveal.on("slidechanged", syncDeckChrome);
+    Reveal.on("resize", syncDeckChromeHeaderLayout);
+    window.addEventListener("resize", syncDeckChromeHeaderLayout);
 
     if (kiosk) {
       document.head.insertAdjacentHTML(
         "beforeend",
-        "<style>#nav-btn,#nav-overlay,#lang-switch,#deck-chrome-left{display:none!important}</style>",
+        "<style>#nav-btn,#nav-overlay,#deck-chrome-left,#deck-chrome-header{display:none!important}</style>",
       );
     }
 

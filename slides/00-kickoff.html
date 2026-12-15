@@ -14,7 +14,7 @@
     <div class="title-layout">
       <div class="title-copy">
         <span class="eyebrow"
-          >B07/26 · Module 3: Software Engineering with AI</span
+          >Module 3: Software Engineering with AI</span
         >
         <h1 class="title-slide-h1">
           <span class="u">MVP Development</span><br />With AI II.
@@ -23,7 +23,7 @@
           A live demo: from a spec to a local app. I build, you watch.
         </p>
         <div class="chips-row">
-          <span class="chip primary">Thu, 17 Sep 2026</span>
+          <span class="chip primary">Tue, 15 Dec 2026</span>
           <span class="chip">Hans Reinl</span>
           <span class="chip">18:00–21:00 · 3 hours</span>
           <span class="chip">English</span>
@@ -35,7 +35,7 @@
           <span class="title-terminal-dot" style="background: #ffbd2e"></span>
           <span class="title-terminal-dot" style="background: #27c93f"></span>
           <span class="title-terminal-title"
-            >openspec/changes/add-race-startlist</span
+            >openspec/changes/add-startlist-shell</span
           >
         </div>
         <div
@@ -76,13 +76,14 @@
             </div>
             <div style="padding-left: 20px">
               <span style="color: #5e95ff">▾</span>
-              <span style="color: #5e95ff">add-race-startlist/</span>
+              <span style="color: #5e95ff">add-startlist-shell/</span>
             </div>
             <div style="padding-left: 34px; color: #fff">proposal.md</div>
             <div style="padding-left: 34px">design.md</div>
             <div style="padding-left: 34px">tasks.md</div>
-            <div style="padding-left: 34px">
-              <span style="color: #fed35b">▸</span> specs/
+            <div style="padding-left: 20px; color: rgba(255, 255, 255, 0.4)">
+              add-race-startlist/
+              <span style="font-size: 9px">· next</span>
             </div>
           </div>
           <div
@@ -107,32 +108,36 @@
               <div>
                 <span style="color: #5e95ff">#</span>
                 <span style="color: #fff; font-weight: 700"
-                  >Add race startlist</span
+                  >Add Startlist shell</span
                 >
               </div>
               <div style="margin-top: 8px; color: #fed35b">## Why</div>
               <div style="color: rgba(255, 255, 255, 0.7)">
-                Replace the season Excel.<br />Races as rows, riders as columns.
+                Club look first.<br />Running empty app — then the slice.
               </div>
               <div style="margin-top: 8px; color: #fed35b">## Scope</div>
-              <div style="color: #27c93f">- Race calendar + start list</div>
-              <div style="color: #27c93f">- Who rides which race</div>
-              <div style="color: #27c93f">- Persist (SQLite)</div>
+              <div style="color: #27c93f">- DSD · Bricolage · Lato</div>
+              <div style="color: #27c93f">- Sticky header</div>
+              <div style="color: #27c93f">- Runs locally</div>
               <div style="margin-top: 8px; color: rgba(255, 255, 255, 0.35)">
                 ## Out of scope
               </div>
               <div style="color: rgba(255, 255, 255, 0.4)">
-                Auth · hosting · Startgeld
+                Calendar · lists · Startgeld
               </div>
             </div>
           </div>
         </div>
       </aside>
     </div>
+    <aside class="notes">
+      Welcome. Watch-only tonight. Title terminal shows the shell first, slice
+      is next. Three hours, English, Cursor on my machine.
+    </aside>
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
-         SLIDE 2 — Speaker
+         SLIDE 2 — Introduction (Hans Reinl)
     ══════════════════════════════════════════════════════ -->
 <section data-background-color="#ffffff">
   <div class="slide-inner top speaker-slide">
@@ -143,53 +148,99 @@
         <span class="dl-bottom">SCHOOL</span>
       </div>
     </div>
-
-    <div class="speaker-layout">
+    <div class="speaker-layout speaker-layout--story">
       <div class="speaker-copy">
+        <span class="eyebrow">About</span>
         <h2>Hans Reinl</h2>
         <p class="speaker-role-line">
-          Independent consultant, software engineer &amp; founder · Cologne
+          AI-Native Systems Architect &amp; Engineering Advisor · Founder of
+          N+One · Faculty @ Claude FDE Program · Cologne
         </p>
         <p class="speaker-lead">
-          I help engineering orgs ship AI-native products: agentic workflows,
-          architecture, and hands-on builds. I also race: tonight’s demo is the
-          Excel my cycling club actually uses.
+          I help teams ship AI into real products. Tonight we go from a written
+          spec to a local MVP with OpenSpec, then build it live.
         </p>
         <div class="speaker-focus">
           <span>AI-Native Systems</span>
           <span>Agentic Workflows</span>
+          <span>Next.js + AI SDK</span>
           <span>Engineering Leadership</span>
-          <span>Road &amp; Gravel Racing</span>
         </div>
-        <div class="speaker-bio-list">
-          <div class="goals-item">
-            <span class="check"></span
-            ><span
-              >Founder of <strong>N+One</strong>: AI coaching for cyclists (chat
-              + training data in the loop)</span
-            >
+        <div class="timeline timeline-compact timeline-with-logos">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2013–20</div>
+            <div class="timeline-body">
+              <strong>Architect &amp; Engineering Manager</strong>
+              <span class="timeline-meta"
+                >Independent · AXA, REWE digital, Vaillant</span
+              >
+            </div>
+            <div class="timeline-logos" aria-label="Mandate">
+              <img class="logo-mark" src="images/logos/axa.svg" alt="AXA" />
+              <img
+                class="logo-mark logo-mark-wide"
+                src="images/logos/rewe.svg"
+                alt="REWE"
+              />
+            </div>
           </div>
-          <div class="goals-item">
-            <span class="check"></span
-            ><span
-              >Independent
-              <strong>engineering &amp; leadership consultant</strong>: AI
-              engineering practices, Next.js, AI SDK</span
-            >
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2021–25</div>
+            <div class="timeline-body">
+              <strong>VP Engineering · Joyn</strong>
+              <span class="timeline-meta"
+                >ProSiebenSat.1 · 6 teams · 55 people · 11M+ MAU · AI practices
+                in production</span
+              >
+            </div>
+            <div class="timeline-logos" aria-label="Joyn">
+              <img
+                class="logo-mark logo-mark-wide"
+                src="images/logos/joyn.svg"
+                alt="Joyn"
+              />
+              <img
+                class="logo-mark logo-mark-wide"
+                src="images/logos/p7s1.png"
+                alt="ProSiebenSat.1"
+              />
+            </div>
           </div>
-          <div class="goals-item">
-            <span class="check"></span
-            ><span
-              >Ex <strong>VP Engineering</strong> at Seven.One / Joyn: 6 teams,
-              55+ people, 11M+ MAU streaming</span
-            >
-          </div>
-          <div class="goals-item">
-            <span class="check"></span
-            ><span
-              >Co-host of <strong>Working Draft</strong> since 2011: weekly web
-              engineering podcast</span
-            >
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">since 2025</div>
+            <div class="timeline-body">
+              <strong>AI Advisor · Founder N+One · Teaching</strong>
+              <span class="timeline-meta"
+                >Consulting on AI engineering · Fractional CTO Fiberfone · DL
+                School · Faculty @ Claude FDE Program · Co-host Working Draft
+                since 2011</span
+              >
+            </div>
+            <div class="timeline-logos" aria-label="Current">
+              <img
+                class="logo-mark logo-mark-wide"
+                src="images/logos/fiberfone.png"
+                alt="Fiberfone"
+              />
+              <img
+                class="logo-mark"
+                src="images/logos/n-plus.svg"
+                alt="N+One"
+              />
+              <img
+                class="logo-mark"
+                src="images/logos/dl-school.svg"
+                alt="Digitale Leute School"
+              />
+              <img
+                class="logo-mark"
+                src="images/logos/anthropic.png"
+                alt="Anthropic"
+              />
+            </div>
           </div>
         </div>
         <p class="speaker-contact">
@@ -217,58 +268,39 @@
           >
         </p>
       </div>
-      <aside class="speaker-card">
-        <div class="speaker-card-photo">
+      <aside class="speaker-visual">
+        <div class="speaker-portrait">
           <img
             alt="Hans Reinl"
-            class="speaker-photo"
+            class="speaker-portrait-photo"
             src="images/hans-reinl.jpg?v=me"
           />
           <img
             alt="N+"
-            class="speaker-card-badge"
+            class="speaker-portrait-badge"
             src="images/n-plus-badge.svg"
           />
         </div>
-        <div class="speaker-card-body">
-          <div class="name">Hans Reinl</div>
-          <div class="role">
-            Consultant &amp; founder. Previously VP Eng Joyn / Seven.One ·
-            Fractional CTO · AXA · REWE digital. Advisor at Fiberfone.
-          </div>
-          <div class="speaker-card-companies">
-            <span>N+One</span>
-            <span>Joyn</span>
-            <span>Seven.One</span>
-            <span>AXA</span>
-            <span>REWE</span>
-          </div>
-          <div class="speaker-card-links">
-            <a
-              class="speaker-card-link"
-              href="https://www.hansreinl.de/"
-              rel="noopener"
-              target="_blank"
-              >hansreinl.de</a
-            >
-            <a
-              class="speaker-card-link"
-              href="https://www.linkedin.com/in/hreinl/"
-              rel="noopener"
-              target="_blank"
-              >LinkedIn</a
-            >
-            <a
-              class="speaker-card-link"
-              href="https://www.hansreinl.de/resume"
-              rel="noopener"
-              target="_blank"
-              >Resume</a
-            >
-          </div>
-        </div>
       </aside>
     </div>
+    <a
+      class="speaker-linkedin-qr"
+      href="https://www.linkedin.com/in/hreinl/"
+      rel="noopener"
+      target="_blank"
+      aria-label="LinkedIn profile QR code"
+    >
+      <img
+        alt=""
+        class="speaker-linkedin-qr-code"
+        src="images/linkedin-qr.png"
+      />
+      <img
+        alt=""
+        class="speaker-linkedin-qr-badge"
+        src="images/logos/linkedin.svg"
+      />
+    </a>
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
@@ -285,53 +317,47 @@
     </div>
 
     <span class="eyebrow">Kickoff · Room Check</span>
-    <h2>Who’s Already Tried This?</h2>
-    <p
-      class="speaker-lead"
-      style="
-        font-size: 15px;
-        line-height: 1.5;
-        color: var(--color-gray-text);
-        max-width: 860px;
-        margin: 0 0 22px;
-      "
-    >
-      Hands up if yes — reactions work too.
-    </p>
-    <div class="step-list" style="max-width: 920px">
-      <div class="step-item">
-        <span class="step-num">01</span>
-        <div>
-          <div class="step-text">
-            Have you <strong>shipped</strong> something with Cursor or Claude
-            Code: a PR, a side project, anything that left your machine?
+    <h2>Who’s tried this?</h2>
+    <p class="speaker-lead">Hands up if yes. Reactions work too.</p>
+    <div class="agenda-timeline">
+      <div class="agenda-act">
+        <div class="agenda-act-num">01</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">
+              Have you <strong>shipped</strong> something with Cursor or Claude
+              Code?
+            </div>
           </div>
-          <div class="step-sub">
-            Trying the chat once does not count. Shipping does.
+          <div class="agenda-act-sub">
+            PR, side project, anything that left your machine. Chat once doesn’t
+            count.
           </div>
         </div>
       </div>
-      <div class="step-item">
-        <span class="step-num">02</span>
-        <div>
-          <div class="step-text">
-            Have you given an agent a
-            <strong>spec it had to follow</strong>: OpenSpec, a markdown spec, a
-            ticket the model was not allowed to ignore?
+      <div class="agenda-act">
+        <div class="agenda-act-num">02</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">
+              Have you given an agent a <strong>spec it had to follow</strong>?
+            </div>
           </div>
-          <div class="step-sub">
-            A vibe prompt in chat does not count. A file in the repo does.
+          <div class="agenda-act-sub">
+            OpenSpec, markdown, a ticket: a file in the repo, not a vibe prompt.
           </div>
         </div>
       </div>
-      <div class="step-item">
-        <span class="step-num">03</span>
-        <div>
-          <div class="step-text">
-            Does your team still run a real process in
-            <strong>Excel or Sheets</strong> that you wish were an app?
+      <div class="agenda-act">
+        <div class="agenda-act-num">03</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">
+              Does your team still run something in
+              <strong>Excel or Sheets</strong>?
+            </div>
           </div>
-          <div class="step-sub">
+          <div class="agenda-act-sub">
             Tonight’s product is exactly that: a club race planner stuck in a
             spreadsheet.
           </div>
@@ -357,74 +383,81 @@
       </div>
     </div>
 
-    <h2 class="agenda-title">Agenda</h2>
-    <div class="agenda-layout">
-      <div class="agenda-pillars">
-        <div class="agenda-pillar">
-          <div class="agenda-num">01</div>
-          <div class="agenda-pillar-copy">
-            <div class="agenda-pillar-title">
-              Initial Instructions &amp; The Idea
-            </div>
-            <div class="agenda-pillar-sub">
-              Assumptions · AGENTS.md · loop · Startlist
-            </div>
+    <span class="eyebrow">Tonight</span>
+    <h2>Agenda</h2>
+    <p class="speaker-lead">
+      Four checkpoints. Two short breaks. Spec first, then the loop, then
+      agents in parallel.
+    </p>
+    <div class="agenda-timeline">
+      <div class="agenda-act">
+        <div class="agenda-act-num">01</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">OpenSpec</div>
+            <div class="agenda-act-time">~25 min</div>
           </div>
-        </div>
-        <div class="agenda-pillar">
-          <div class="agenda-num">02</div>
-          <div class="agenda-pillar-copy">
-            <div class="agenda-pillar-title">Live 1 · Propose &amp; Apply</div>
-            <div class="agenda-pillar-sub">The loop twice · quality gate</div>
+          <div class="agenda-act-sub">
+            Assumptions · AGENTS.md · change folder · the loop
           </div>
+          <div class="agenda-act-blocks">Kickoff · poll · contract · instructions</div>
         </div>
-        <div class="agenda-pillar">
-          <div class="agenda-num">03</div>
-          <div class="agenda-pillar-copy">
-            <div class="agenda-pillar-title">
-              Live 2 · Linear &amp; Agents &amp; Multitasking
-            </div>
-            <div class="agenda-pillar-sub">Two issues · cloud agents · PRs</div>
+      </div>
+      <div class="agenda-act">
+        <div class="agenda-act-num">02</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">The Idea</div>
+            <div class="agenda-act-time">~15 min</div>
+          </div>
+          <div class="agenda-act-sub">
+            Excel → Startlist · shell then slice · later stays later
+          </div>
+          <div class="agenda-act-blocks">Product · notes · change ids</div>
+        </div>
+      </div>
+      <div class="agenda-break" aria-hidden="true">
+        <span>Break 1 · then Live 1</span>
+      </div>
+      <div class="agenda-act">
+        <div class="agenda-act-num">03</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">Live 1 · Propose &amp; Apply</div>
+            <div class="agenda-act-time">~50 min</div>
+          </div>
+          <div class="agenda-act-sub">
+            Shell · sync · archive · slice · quality gate · branch
+          </div>
+          <div class="agenda-act-blocks">
+            Propose · review · apply · verify · PR
           </div>
         </div>
       </div>
-      <div class="agenda-timing">
-        <table>
-          <tr>
-            <td>Kickoff · poll · contract</td>
-            <td>0:00–0:12</td>
-          </tr>
-          <tr>
-            <td>Initial Instructions</td>
-            <td>0:12–0:35</td>
-          </tr>
-          <tr>
-            <td>Product idea + what we propose</td>
-            <td>0:35–0:45</td>
-          </tr>
-          <tr class="break">
-            <td>Break</td>
-            <td>0:45–0:55</td>
-          </tr>
-          <tr>
-            <td>Live 1 · The Loop, Twice</td>
-            <td>0:55–1:45</td>
-          </tr>
-          <tr class="break">
-            <td>Break</td>
-            <td>1:45–1:55</td>
-          </tr>
-          <tr>
-            <td>Live 2 · Linear &amp; Agents &amp; Multitasking</td>
-            <td>1:55–2:35</td>
-          </tr>
-          <tr>
-            <td>Recap · Q&amp;A · optional next steps</td>
-            <td>2:35–3:00</td>
-          </tr>
-        </table>
+      <div class="agenda-break" aria-hidden="true">
+        <span>Break 2 · then Live 2</span>
+      </div>
+      <div class="agenda-act">
+        <div class="agenda-act-num">04</div>
+        <div class="agenda-act-body">
+          <div class="agenda-act-head">
+            <div class="agenda-act-title">
+              Live 2 · Linear &amp; Agents
+            </div>
+            <div class="agenda-act-time">~60 min</div>
+          </div>
+          <div class="agenda-act-sub">
+            Two issues · cloud agents · PRs · wrap-up · Q&amp;A
+          </div>
+          <div class="agenda-act-blocks">Live 2 · habits · Monday · Q&amp;A</div>
+        </div>
       </div>
     </div>
+    <aside class="notes">
+      Match the four checkpoints on every recap. Break 1 after Idea, Break 2
+      after Live 1. Act 01 OpenSpec ~25 with kickoff; Act 02 Idea ~15; Live 1
+      ~50 including demo; Live 2 + close ~60. Total with breaks ≈ 3h.
+    </aside>
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
@@ -441,7 +474,7 @@
     </div>
 
     <span class="eyebrow">Kickoff · Goals</span>
-    <h2 class="goals-title">What You’ll Take Away From the Demo</h2>
+    <h2 class="goals-title">What you’ll take away</h2>
     <div
       style="
         display: grid;
@@ -470,7 +503,7 @@
         <div class="goals-item">
           <span class="check"></span
           ><span
-            >See a <strong>wrong turn get caught</strong> in review — update the
+            >See a <strong>wrong turn get caught</strong> in review. Update the
             proposal before you apply.</span
           >
         </div>
@@ -482,7 +515,7 @@
         </div>
         <div class="goals-item">
           <span class="check"></span
-          ><span>Leave knowing the loop. Practice later.</span>
+          ><span>Leave knowing the loop. Practice it later if you want.</span>
         </div>
       </div>
       <aside class="out-of-scope">
@@ -499,10 +532,14 @@
           </li>
         </ul>
         <p class="out-of-scope-foot">
-          <strong>Watch-only.</strong> You don’t code along — ask anything.
+          <strong>Watch-only.</strong> You don’t code along. Ask anything.
         </p>
       </aside>
     </div>
+    <aside class="notes">
+      Five takeaways, then the out-of-scope box. Stop before release; quality
+      gate still runs. Watch-only. Say it again on the next slide.
+    </aside>
   </div>
 </section>
 <!-- ══════════════════════════════════════════════════════
@@ -519,7 +556,7 @@
     </div>
 
     <span class="eyebrow">Kickoff · Contract</span>
-    <h2>Watch-Only Tonight.</h2>
+    <h2>Watch-only tonight.</h2>
     <p
       class="speaker-lead"
       style="
@@ -530,8 +567,8 @@
         margin: 0 0 24px;
       "
     >
-      A live walkthrough of how an MVP ships with AI — not a lab. Ask questions,
-      interrupt when something is unclear. Short pauses sit inside the demo.
+      This is a live walkthrough, not a lab. Ask questions. Interrupt when
+      something is unclear. Short pauses sit inside the demo.
     </p>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px">
       <div
@@ -544,8 +581,8 @@
       >
         <div class="principle-title" style="margin-bottom: 8px">Live tool</div>
         <div class="principle-desc">
-          <strong>Cursor</strong> on my machine. Prepared repo already has
-          <code>openspec init</code>. We do not install or code along.
+          <strong>Cursor</strong> on my machine. Empty GitHub repo —
+          we init OpenSpec and build from scratch. We do not code along.
         </div>
       </div>
       <div
@@ -576,11 +613,15 @@
         </div>
         <div class="principle-desc">
           I <strong>spec the system</strong> and
-          <strong>walk the loop twice</strong>: propose, review, apply — shell,
-          then the slice. Specs in English. Demo product: replace a real
-          cycling-club Excel (season race planner).
+          <strong>walk the loop twice</strong>: propose, review, apply. First
+          the shell, then the slice. Specs in English. Demo product: replace a
+          real cycling-club Excel (season race planner).
         </div>
       </div>
     </div>
+    <aside class="notes">
+      Cursor on my machine, empty repo, watch-only. Two loops: shell then
+      slice. Ask anything; no code-along.
+    </aside>
   </div>
 </section>
